@@ -12,6 +12,8 @@ import os
 from decouple import config as env
 from django.core.asgi import get_asgi_application
 
+import utils.transport
+import utils.session
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', env('DJANGO_SETTINGS_MODULE', default='config.settings.prod'))
 
 application = get_asgi_application()
